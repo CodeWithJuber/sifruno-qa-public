@@ -1,0 +1,1 @@
+<?php header("Content-Type: text/plain; charset=utf-8"); echo "SIFQA_PUBLIC_V1\nphp=" . PHP_MAJOR_VERSION . "." . PHP_MINOR_VERSION . "\n";
