@@ -1,0 +1,1 @@
+<?php header("Content-Type: text/plain; charset=utf-8"); echo "SIFQA_SUBDIR_V1\n";
